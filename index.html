@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="pt-MZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>(function(){const origFetch=window.fetch;window.fetch=function(input,init){const url=typeof input==="string"?input:(input&&input.url)||"";if(url.includes("/_serverFn/")){return Promise.resolve(new Response(JSON.stringify({result:window.__MARTA_CATALOG__||{banners:[],categories:[],products:[],paymentMethods:[],settings:{business_name:"Marta Bolos"}}}),{status:200,headers:{"Content-Type":"application/json"}}));}if(url.includes("/__l5e/trackevents")){return Promise.resolve(new Response("{}",{status:200,headers:{"Content-Type":"application/json"}}));}return origFetch.apply(this,arguments);};})();</script><link rel="preload" as="image" href="pics/cake-chocolate-BdXXhkic.jpg"><link rel="stylesheet" href="styles/styles-TMR5g5fH.css" data-precedence="default"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Playfair+Display:ital,wght@0,500..700;1,500..700&amp;display=swap" data-precedence="default"><title>Marta Bolos — Menu Digital &amp; Encomendas em Moçambique</title><meta name="author" content="Marta Bolos"><meta name="description" content="Encomende bolos artesanais, Red Velvet, Chocolate Belga e Bolos Personalizados na Marta Bolos em Moçambique."><meta property="og:title" content="Marta Bolos — Menu Digital &amp; Encomendas"><meta property="og:description" content="Bolos artesanais feitos à mão em Moçambique. Peça pelo catálogo digital e confirme no WhatsApp."><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="modulepreload" href="scripts/index-CoQl3HR8.js"><link rel="modulepreload" href="scripts/routes-GZ6nlB5v.js"><link rel="modulepreload" href="scripts/MobileBottomNav-Bd64QEwi.js"><link rel="modulepreload" href="scripts/media-gExF6vZ0.js"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"><link rel="icon" href="pics/favicon.ico" type="image/x-icon">
+<style>
+	#lovable-badge {
+		display: none !important;
+		--badge-bg: #1b1b1b;
+		--badge-text: #c5c1b9;
+		--badge-text-hover: #dcdad5;
+		--badge-radius: 6px;
+		--badge-padding: 8px;
+		--badge-gap: 6px;
+		--badge-shadow: 
+			0 0 0 1px rgba(0, 0, 0, 0.88),
+			0 1px 0 0 rgba(0, 0, 0, 0.04),
+			0 2px 2px -1px rgba(0, 0, 0, 0.08),
+			0 4px 4px -2px rgba(0, 0, 0, 0.08),
+			0 8px 8px -4px rgba(0, 0, 0, 0.08),
+			0 16px 16px -8px rgba(0, 0, 0, 0.08);
+		--badge-transition-duration: 0.2s;
+		--badge-transition-easing: cubic-bezier(0.16, 1, 0.32, 1);
+		--focus-color: #575ECF;
+		--focus-offset: 2px;
+		--focus-width: 2px;
+		
+		position: fixed;
+		bottom: 12px;
+		right: 12px;
+		height: 24px;
+		display: flex;
+		align-items: center;
+		z-index: 1000000;
+		background-color: var(--badge-bg) !important;
+		color: var(--badge-text) !important;
+		border-radius: var(--badge-radius);
+		box-shadow: var(--badge-shadow) !important;
+		font-size: 12px;
+		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+		font-weight: 400 !important;
+		text-transform: none !important;
+		font-feature-settings: normal !important;
+		transform: translateZ(0);
+		will-change: transform, opacity;
+		transition: opacity var(--badge-transition-duration) var(--badge-transition-easing);
+	}
+
+	#lovable-badge.closing {
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	#lovable-badge-cta {
+		display: flex;
+		align-items: baseline;
+		gap: var(--badge-gap);
+		box-sizing: border-box;
+		padding: 4px var(--badge-padding) 0;
+		height: 100%;
+		color: inherit;
+		text-decoration: none;
+		white-space: nowrap;
+		border-radius: var(--badge-radius) 0 0 var(--badge-radius);
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-cta:hover {
+		background: rgba(255, 255, 255, 0.04);
+		color: var(--badge-text-hover);
+	}
+
+	#lovable-badge-cta:active {
+		transform: scale(0.98);
+	}
+
+	#lovable-badge-cta:focus {
+		outline: none;
+	}
+
+	#lovable-badge-cta:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: var(--focus-offset);
+		z-index: 1;
+	}
+
+	#lovable-badge-text {
+		line-height: 1;
+	}
+
+	/* The wordmark baseline sits at y=12 of the 16px logo; an empty 12px box
+	   makes that the flex baseline so the text aligns to it on any system font. */
+	#lovable-badge-logo {
+		position: relative;
+		display: block;
+		width: 52px;
+		height: 12px;
+	}
+
+	#lovable-badge-logo svg {
+		position: absolute;
+		top: 0;
+		left: 0;
+	}
+
+	#lovable-badge-divider {
+		width: 1px;
+		height: 24px;
+		background-color: rgba(255, 255, 255, 0.04);
+		flex-shrink: 0;
+	}
+
+	#lovable-badge-close {
+		width: 24px;
+		height: 24px;
+		min-width: 24px;
+		min-height: 24px;
+		cursor: pointer;
+		background: none;
+		border: none;
+		padding: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 0 var(--badge-radius) var(--badge-radius) 0;
+		flex-shrink: 0;
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-close:hover {
+		background: rgba(255, 255, 255, 0.04);
+	}
+
+	#lovable-badge-close:active {
+		transform: scale(0.92);
+	}
+
+	#lovable-badge-close:focus {
+		outline: none;
+	}
+
+	#lovable-badge-close:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: calc(var(--focus-offset) * -1);
+		z-index: 1;
+	}
+
+	#lovable-badge-close svg path {
+		fill: var(--badge-text);
+		transition: fill var(--badge-transition-duration) ease;
+	}
+
+	#lovable-badge-close:hover svg path {
+		fill: var(--badge-text-hover);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		#lovable-badge,
+		#lovable-badge-cta,
+		#lovable-badge-close,
+		#lovable-badge-close svg path {
+			transition: none;
+		}
+		
+		#lovable-badge-cta:active,
+		#lovable-badge-close:active {
+			transform: none;
+		}
+	}
+
+	@media (prefers-contrast: high) {
+		#lovable-badge {
+			--badge-bg: #000;
+			--badge-text: #fff;
+			--badge-text-hover: #fff;
+			border: 2px solid currentColor;
+		}
+		
+		#lovable-badge-cta:focus-visible,
+		#lovable-badge-close:focus-visible {
+			outline-width: 3px;
+		}
+	}
+</style>
+<script defer="" src="scripts/events.js" data-artifact-kind="dwl_content_hash" data-artifact-id="82154813f500395d6ee4da163f704995af86587e96ed65d6ae630b0de7b14824" data-commit-sha="6d87365d913080a2ea988b9a3fe544245cf25564" data-context-token="v1.eyJwcm9qZWN0X2lkIjoibG92cF8zd2tyeThwNW1jOHNtYjk3N3FhdzB0d3BjYiIsImFydGlmYWN0X2tpbmQiOiJkd2xfY29udGVudF9oYXNoIiwiYXJ0aWZhY3RfaWQiOiI4MjE1NDgxM2Y1MDAzOTVkNmVlNGRhMTYzZjcwNDk5NWFmODY1ODdlOTZlZDY1ZDZhZTYzMGIwZGU3YjE0ODI0IiwiY29tbWl0X3NoYSI6IjZkODczNjVkOTEzMDgwYTJlYTk4OGI5YTNmZTU0NDI0NWNmMjU1NjQiLCJleHAiOjE3OTg5MTYyMDV9.1Ye-TSDPNRwhCfAbs4spIo1RWXLRADZjUl5vvc2Y0Sc" data-autocapture="1" data-consent="1"></script><meta name="twitter:title" content="Marta Bolos — Menu Digital &amp;amp; Encomendas"><meta name="twitter:description" content="Bolos artesanais feitos à mão em Moçambique. Peça pelo catálogo digital e confirme no WhatsApp."><meta property="og:image" content="pics/51302757a6f94547f8194d2684831807_1796323202371.png"><meta name="twitter:image" content="pics/51302757a6f94547f8194d2684831807_1796323202371.png"></head><body><!--$--><div class="min-h-screen bg-background pb-24 md:pb-12"><header class="rounded-b-[2rem] bg-primary px-4 pb-6 pt-5 text-primary-foreground shadow-md sm:px-6"><div class="mx-auto max-w-5xl space-y-5"><div class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3"><div class="min-w-0"><p class="flex items-center gap-1.5 text-xs text-primary-foreground/80"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin h-3.5 w-3.5 shrink-0" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="truncate">Maputo, Moçambique</span></p><h1 class="truncate font-display text-2xl font-bold tracking-tight sm:text-3xl">Marta Bolos</h1></div><div class="flex items-center gap-2"><nav class="hidden items-center gap-5 text-sm font-medium md:flex"><a class="hover:underline active" href="/" data-status="active" aria-current="page">Início</a><a class="text-primary-foreground/85 hover:text-primary-foreground" href="/explorar">Explorar</a><a class="text-primary-foreground/85 hover:text-primary-foreground" href="/contacto">Contacto</a></nav><a aria-label="Abrir carrinho" class="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-secondary text-primary-foreground transition-colors hover:bg-secondary/80" href="/carrinho"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag h-5 w-5" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg></a></div></div><div class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg><input type="search" placeholder="Procurar bolos, chocolate, red velvet..." aria-label="Procurar bolos" class="w-full rounded-2xl bg-card py-3 pl-11 pr-4 text-sm text-foreground placeholder:text-muted-foreground shadow-xs outline-none focus:ring-2 focus:ring-accent" value=""></div></div></header><main class="mx-auto max-w-5xl space-y-8 px-4 pt-6 sm:px-6"><section aria-label="Ofertas especiais" class="space-y-3"><div class="flex items-center justify-between"><h2 class="font-display text-xl font-semibold text-foreground sm:text-2xl">Ofertas Especiais</h2></div><div class="relative overflow-hidden rounded-3xl bg-accent/65 p-5 shadow-sm transition-all sm:p-7"><div class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 sm:gap-8"><div class="min-w-0 space-y-2.5"><span class="inline-block rounded-full bg-card px-3 py-1 text-xs font-medium text-primary shadow-xs">Especial da Semana</span><h3 class="font-display text-2xl font-bold leading-tight text-foreground sm:text-3xl">Bolos Artesanais Feitos na Hora</h3><p class="line-clamp-2 text-sm text-muted-foreground sm:text-base">Descubra o sabor inconfundível do chocolate belga em Maputo.</p><div class="pt-1"><a href="#destaques" class="inline-flex items-center rounded-full bg-primary px-5 py-2 text-xs font-semibold text-primary-foreground shadow-sm transition-transform hover:scale-[1.02] hover:bg-secondary sm:text-sm">Ver Menu</a></div></div><div class="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border-4 border-card shadow-md sm:h-40 sm:w-40"><img src="pics/cake-chocolate-BdXXhkic.jpg" alt="Bolos Artesanais Feitos na Hora" width="320" height="320" class="h-full w-full object-cover"></div></div></div><div class="flex justify-center gap-2"><button type="button" aria-label="Ver banner 1" class="h-2 rounded-full transition-all w-6 bg-primary"></button><button type="button" aria-label="Ver banner 2" class="h-2 rounded-full transition-all w-2 bg-primary/25 hover:bg-primary/50"></button></div></section><section aria-label="Categorias" class="space-y-3"><div class="flex items-center justify-between"><h2 class="font-display text-xl font-semibold text-foreground sm:text-2xl">Categorias</h2></div><div class="flex gap-4 overflow-x-auto pb-2"><button type="button" class="group flex shrink-0 flex-col items-center gap-2 text-center"><div class="h-16 w-16 overflow-hidden rounded-full border-2 p-0.5 transition-all sm:h-20 sm:w-20 border-transparent group-hover:border-primary/40"><img src="pics/cake-chocolate-BdXXhkic.jpg" alt="Chocolate" loading="lazy" width="160" height="160" class="h-full w-full rounded-full object-cover"></div><span class="max-w-[84px] truncate text-xs font-medium sm:text-sm text-foreground">Chocolate</span></button><button type="button" class="group flex shrink-0 flex-col items-center gap-2 text-center"><div class="h-16 w-16 overflow-hidden rounded-full border-2 p-0.5 transition-all sm:h-20 sm:w-20 border-transparent group-hover:border-primary/40"><img src="pics/cake-red-velvet-DYRIAmGE.jpg" alt="Red Velvet" loading="lazy" width="160" height="160" class="h-full w-full rounded-full object-cover"></div><span class="max-w-[84px] truncate text-xs font-medium sm:text-sm text-foreground">Red Velvet</span></button><button type="button" class="group flex shrink-0 flex-col items-center gap-2 text-center"><div class="h-16 w-16 overflow-hidden rounded-full border-2 p-0.5 transition-all sm:h-20 sm:w-20 border-transparent group-hover:border-primary/40"><img src="pics/cake-caramel-Dymu-2Ng.jpg" alt="Caramelo" loading="lazy" width="160" height="160" class="h-full w-full rounded-full object-cover"></div><span class="max-w-[84px] truncate text-xs font-medium sm:text-sm text-foreground">Caramelo</span></button><button type="button" class="group flex shrink-0 flex-col items-center gap-2 text-center"><div class="h-16 w-16 overflow-hidden rounded-full border-2 p-0.5 transition-all sm:h-20 sm:w-20 border-transparent group-hover:border-primary/40"><img src="pics/cake-custom-BDpuXXt9.jpg" alt="Bolos Personalizados" loading="lazy" width="160" height="160" class="h-full w-full rounded-full object-cover"></div><span class="max-w-[84px] truncate text-xs font-medium sm:text-sm text-foreground">Bolos Personalizados</span></button></div></section><section id="destaques" aria-label="Produtos em Destaque" class="space-y-4"><div class="flex items-center justify-between"><h2 class="font-display text-xl font-semibold text-foreground sm:text-2xl">Produtos em Destaque</h2><a class="text-xs font-semibold text-primary hover:underline sm:text-sm" href="/explorar">Ver todos</a></div><div class="grid grid-cols-2 gap-3.5 sm:grid-cols-3 sm:gap-5"><article class="group flex flex-col overflow-hidden rounded-3xl bg-card p-2.5 shadow-xs transition-shadow hover:shadow-md sm:p-3.5"><a class="relative aspect-square w-full overflow-hidden rounded-2xl bg-muted" href="/produto/bolo-de-chocolate-belga"><img src="pics/cake-chocolate-BdXXhkic.jpg" alt="Bolo de Chocolate Belga" loading="lazy" width="512" height="512" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"><span class="absolute left-2 top-2 rounded-full bg-card/90 px-2.5 py-0.5 text-[10px] font-semibold text-primary backdrop-blur-xs">Disponível</span></a><div class="flex flex-1 flex-col justify-between pt-3"><div><a class="line-clamp-1 font-display text-base font-semibold text-foreground hover:text-primary sm:text-lg" href="/produto/bolo-de-chocolate-belga">Bolo de Chocolate Belga</a><p class="mt-0.5 line-clamp-2 text-xs text-muted-foreground">Massa húmida de cacau puro com ganache cremosa de chocolate negro e raspas artesanais.</p></div><div class="mt-3 flex items-center justify-between gap-2"><span class="text-sm font-bold text-primary sm:text-base">1450 MT</span><button type="button" aria-label="Adicionar Bolo de Chocolate Belga ao carrinho" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xs transition-transform hover:scale-105 hover:bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div></div></article><article class="group flex flex-col overflow-hidden rounded-3xl bg-card p-2.5 shadow-xs transition-shadow hover:shadow-md sm:p-3.5"><a class="relative aspect-square w-full overflow-hidden rounded-2xl bg-muted" href="/produto/red-velvet-classico"><img src="pics/cake-red-velvet-DYRIAmGE.jpg" alt="Red Velvet Clássico" loading="lazy" width="512" height="512" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"><span class="absolute left-2 top-2 rounded-full bg-card/90 px-2.5 py-0.5 text-[10px] font-semibold text-primary backdrop-blur-xs">Disponível</span></a><div class="flex flex-1 flex-col justify-between pt-3"><div><a class="line-clamp-1 font-display text-base font-semibold text-foreground hover:text-primary sm:text-lg" href="/produto/red-velvet-classico">Red Velvet Clássico</a><p class="mt-0.5 line-clamp-2 text-xs text-muted-foreground">Bolo aveludado de cacau suave recheado com creme de queijo fresco e frutos vermelhos.</p></div><div class="mt-3 flex items-center justify-between gap-2"><span class="text-sm font-bold text-primary sm:text-base">1550 MT</span><button type="button" aria-label="Adicionar Red Velvet Clássico ao carrinho" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xs transition-transform hover:scale-105 hover:bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div></div></article><article class="group flex flex-col overflow-hidden rounded-3xl bg-card p-2.5 shadow-xs transition-shadow hover:shadow-md sm:p-3.5"><a class="relative aspect-square w-full overflow-hidden rounded-2xl bg-muted" href="/produto/caramelo-salgado-nozes"><img src="pics/cake-caramel-Dymu-2Ng.jpg" alt="Caramelo Salgado &amp; Nozes" loading="lazy" width="512" height="512" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"><span class="absolute left-2 top-2 rounded-full bg-card/90 px-2.5 py-0.5 text-[10px] font-semibold text-primary backdrop-blur-xs">Disponível</span></a><div class="flex flex-1 flex-col justify-between pt-3"><div><a class="line-clamp-1 font-display text-base font-semibold text-foreground hover:text-primary sm:text-lg" href="/produto/caramelo-salgado-nozes">Caramelo Salgado &amp; Nozes</a><p class="mt-0.5 line-clamp-2 text-xs text-muted-foreground">Camadas macias de baunilha com caramelo salgado artesanal e nozes pecan caramelizadas.</p></div><div class="mt-3 flex items-center justify-between gap-2"><span class="text-sm font-bold text-primary sm:text-base">1600 MT</span><button type="button" aria-label="Adicionar Caramelo Salgado &amp; Nozes ao carrinho" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xs transition-transform hover:scale-105 hover:bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div></div></article></div></section><section id="personalizados" aria-label="Bolos Personalizados" class="space-y-4 rounded-3xl bg-accent/55 p-5 sm:p-7"><div class="space-y-1"><p class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-3.5 w-3.5" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>Feitos à sua medida</p><h2 class="font-display text-2xl font-bold text-foreground sm:text-3xl">BOLOS PERSONALIZADOS</h2><p class="text-sm text-muted-foreground">Casamentos, aniversários e eventos especiais. Fale connosco no WhatsApp para definir tamanho, decoração e orçamento.</p></div><div class="grid grid-cols-1 gap-4 sm:grid-cols-2"><article class="flex flex-col overflow-hidden rounded-3xl bg-card shadow-xs sm:flex-row"><div class="aspect-square w-full shrink-0 sm:w-40"><img src="pics/cake-custom-BDpuXXt9.jpg" alt="Bolo de Celebração 2 Andares" loading="lazy" width="400" height="400" class="h-full w-full object-cover"></div><div class="flex flex-1 flex-col justify-between p-4"><div><h3 class="font-display text-lg font-semibold text-foreground">Bolo de Celebração 2 Andares</h3><p class="mt-1 text-xs text-muted-foreground">Bolo exclusivo de dois andares com cobertura em buttercream marfim, flores secas e macarons.</p></div><div class="mt-4"><a href="https://wa.me/258840000000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda%20de%20um%20bolo%20personalizado.%20Podem%20ajudar-me%20com%20os%20detalhes%2C%20tamanho%2C%20decora%C3%A7%C3%A3o%20e%20or%C3%A7amento%3F%0A%0ARefer%C3%AAncia%3A%20Bolo%20de%20Celebra%C3%A7%C3%A3o%202%20Andares" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-4 py-2.5 text-xs font-semibold text-primary-foreground transition-colors hover:bg-secondary sm:text-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle h-4 w-4" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>Falar com o vendedor</a></div></div></article></div></section></main><footer class="mx-auto mt-10 max-w-5xl border-t border-border px-4 py-6 text-center text-xs text-muted-foreground sm:px-6"><p>Marta Bolos — Confeitaria Artesanal em Moçambique.</p><div class="mt-2 flex items-center justify-center gap-4"><a class="hover:text-primary hover:underline" href="/contacto">Contacto &amp; Horários</a><span>·</span><a class="hover:text-primary hover:underline" href="/admin">Área Administrativa</a></div><p class="mt-2"><a href="https://www.instagram.com/menova.mz/" target="_blank" rel="noopener noreferrer" class="hover:text-primary hover:underline">CRIADO POR MENOVA.MZ</a></p></footer><nav aria-label="Navegação principal" class="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-accent/95 backdrop-blur-md md:hidden"><div class="mx-auto grid max-w-lg grid-cols-4 px-2 py-2"><a class="relative flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 text-xs font-medium transition-colors text-primary active" href="/" data-status="active" aria-current="page"><span class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house h-5 w-5" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg></span><span>Início</span></a><a class="relative flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 text-xs font-medium transition-colors text-muted-foreground hover:text-foreground" href="/explorar"><span class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-compass h-5 w-5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path></svg></span><span>Explorar</span></a><a class="relative flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 text-xs font-medium transition-colors text-muted-foreground hover:text-foreground" href="/carrinho"><span class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag h-5 w-5" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg></span><span>Carrinho</span></a><a class="relative flex flex-col items-center justify-center gap-1 rounded-2xl py-1.5 text-xs font-medium transition-colors text-muted-foreground hover:text-foreground" href="/contacto"><span class="relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-5 w-5" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg></span><span>Contacto</span></a></div></nav></div><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section><script data-tsr-stream-part="">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/scripts/index-CoQl3HR8.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/scripts/index-CoQl3HR8.js"}}]},"/":$R[8]={preloads:$R[9]=["/scripts/routes-GZ6nlB5v.js","/scripts/MobileBottomNav-Bd64QEwi.js","/scripts/media-gExF6vZ0.js"]}}},matches:$R[10]=[$R[11]={i:"__root__#",u:1796324205282,s:"success",ssr:!0},$R[12]={i:"##",u:1796324205706,s:"success",l:$R[13]={banners:$R[14]=[$R[15]={id:"e8d0a425-813c-45d9-84fa-35489d1e97dc",title:"Bolos Artesanais Feitos na Hora",subtitle:"Descubra o sabor inconfundível do chocolate belga em Maputo.",badge_text:"Especial da Semana",cta_text:"Ver Menu",destination_url:"#destaques",image_url:"asset:cake-chocolate",sort_order:1,is_active:!0,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[16]={id:"c179ef8a-bad8-443a-8516-1d66b6d073f8",title:"Bolos Personalizados para Eventos",subtitle:"Casamentos, aniversários e celebrações feitos à sua medida.",badge_text:"Por Encomenda",cta_text:"Pedir Orçamento",destination_url:"#personalizados",image_url:"asset:cake-custom",sort_order:2,is_active:!0,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"}],categories:$R[17]=[$R[18]={id:"11111111-1111-1111-1111-111111111101",name:"Chocolate",slug:"chocolate",image_url:"asset:cake-chocolate",sort_order:1,is_active:!0,is_personalized:!1,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[19]={id:"11111111-1111-1111-1111-111111111102",name:"Red Velvet",slug:"red-velvet",image_url:"asset:cake-red-velvet",sort_order:2,is_active:!0,is_personalized:!1,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[20]={id:"11111111-1111-1111-1111-111111111103",name:"Caramelo",slug:"caramelo",image_url:"asset:cake-caramel",sort_order:3,is_active:!0,is_personalized:!1,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[21]={id:"11111111-1111-1111-1111-111111111104",name:"Bolos Personalizados",slug:"bolos-personalizados",image_url:"asset:cake-custom",sort_order:4,is_active:!0,is_personalized:!0,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"}],products:$R[22]=[$R[23]={id:"68fc56e6-5201-4279-98dd-b25441da0ec8",category_id:"11111111-1111-1111-1111-111111111101",name:"Bolo de Chocolate Belga",slug:"bolo-de-chocolate-belga",description:"Massa húmida de cacau puro com ganache cremosa de chocolate negro e raspas artesanais.",price_mt:1450,main_image_url:"asset:cake-chocolate",gallery_urls:$R[24]=["asset:cake-chocolate","asset:cake-caramel"],variations:$R[25]=[$R[26]={label:"1 Kg",price_mt:1450},$R[27]={label:"2 Kg",price_mt:2600},$R[28]={label:"3 Kg",price_mt:3750}],additional_options:$R[29]=[$R[30]={label:"Placa Feliz Aniversário",price_mt:150},$R[31]={label:"Caixa Presente Premium",price_mt:200}],product_type:"regular",is_available:!0,is_hidden:!1,is_featured:!0,whatsapp_override:null,sort_order:1,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[32]={id:"61d3e610-2539-41e8-b223-be6609580ab3",category_id:"11111111-1111-1111-1111-111111111102",name:"Red Velvet Clássico",slug:"red-velvet-classico",description:"Bolo aveludado de cacau suave recheado com creme de queijo fresco e frutos vermelhos.",price_mt:1550,main_image_url:"asset:cake-red-velvet",gallery_urls:$R[33]=["asset:cake-red-velvet","asset:cake-custom"],variations:$R[34]=[$R[35]={label:"1 Kg",price_mt:1550},$R[36]={label:"2 Kg",price_mt:2800}],additional_options:$R[37]=[$R[38]={label:"Frutos Vermelhos Extra",price_mt:250},$R[39]={label:"Placa Feliz Aniversário",price_mt:150}],product_type:"regular",is_available:!0,is_hidden:!1,is_featured:!0,whatsapp_override:null,sort_order:2,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[40]={id:"501a833b-cf6f-48cb-877f-e0f1485c496a",category_id:"11111111-1111-1111-1111-111111111103",name:"Caramelo Salgado & Nozes",slug:"caramelo-salgado-nozes",description:"Camadas macias de baunilha com caramelo salgado artesanal e nozes pecan caramelizadas.",price_mt:1600,main_image_url:"asset:cake-caramel",gallery_urls:$R[41]=["asset:cake-caramel","asset:cake-chocolate"],variations:$R[42]=[$R[43]={label:"1 Kg",price_mt:1600},$R[44]={label:"2 Kg",price_mt:2950}],additional_options:$R[45]=[$R[46]={label:"Calda Extra de Caramelo",price_mt:150}],product_type:"regular",is_available:!0,is_hidden:!1,is_featured:!0,whatsapp_override:null,sort_order:3,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[47]={id:"8552fa56-54d5-4269-9255-3a10e32cddef",category_id:"11111111-1111-1111-1111-111111111104",name:"Bolo de Celebração 2 Andares",slug:"bolo-celebracao-2-andares",description:"Bolo exclusivo de dois andares com cobertura em buttercream marfim, flores secas e macarons.",price_mt:null,main_image_url:"asset:cake-custom",gallery_urls:$R[48]=["asset:cake-custom"],variations:$R[49]=[],additional_options:$R[50]=[],product_type:"personalized",is_available:!0,is_hidden:!1,is_featured:!0,whatsapp_override:null,sort_order:4,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"}],paymentMethods:$R[51]=[$R[52]={id:"8687ccee-84ab-4337-962c-78f0d03a6b67",name:"M-Pesa",description:"Pagamento móvel rápido via M-Pesa",is_active:!0,sort_order:1,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[53]={id:"6118b526-6acb-4994-9360-e4fead90823b",name:"e-Mola",description:"Pagamento móvel via e-Mola",is_active:!0,sort_order:2,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[54]={id:"de66e174-4df4-47ed-a915-d466b207f721",name:"Transferência Bancária",description:"BIM, BCI ou Standard Bank",is_active:!0,sort_order:3,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"},$R[55]={id:"1da59f9a-052d-4e2c-abdd-397934a4bb84",name:"Dinheiro na Entrega / Levantamento",description:"Pague em numerário ao receber",is_active:!0,sort_order:4,created_at:"2026-12-03T18:33:38.615844+00:00",updated_at:"2026-12-03T18:33:38.615844+00:00"}],settings:$R[56]={id:1,business_name:"Marta Bolos",logo_url:"",description:"Confeitaria artesanal em Moçambique. Bolos feitos à mão com ingredientes selecionados.",phone:"+258 84 000 0000",whatsapp_main:"258840000000",whatsapp_personalized:"258840000000",whatsapp_default_message:"Olá! Gostaria de fazer uma encomenda de um bolo personalizado. Podem ajudar-me com os detalhes, tamanho, decoração e orçamento?",delivery_enabled:!0,collection_enabled:!0,delivery_fee_mt:150,delivery_instructions:"Entregas em Maputo e Matola das 09h00 às 18h00.",collection_instructions:"Levantamento na nossa loja na Av. Julius Nyerere, Maputo, após confirmação no WhatsApp.",opening_hours:"Segunda a Sábado: 08h00 – 19h00",store_location:"Maputo, Moçambique",instagram_url:"",facebook_url:"",footer_text:"Marta Bolos — Confeitaria Artesanal em Moçambique.",updated_at:"2026-12-03T18:33:38.615844+00:00"}},ssr:!0}]})($R["tsr"]);window.__MARTA_CATALOG__=$_TSR?.router?.matches?.[1]?.l;$_TSR.e();{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script><script type="module" async="" src="scripts/index-CoQl3HR8.js"></script><script>document.currentScript.remove();/*$tsr-stream-boundary*/</script>
+<aside id="lovable-badge" role="complementary" dir="ltr" lang="en" aria-label="Edit with Lovable">
+	<a id="lovable-badge-cta" target="_blank" href="https://lovable.dev/projects/lovp_3wkry8p5mc8smb977qaw0twpcb?utm_source=lovable-badge" rel="noopener nofollow" aria-label="Edit with Lovable">
+		<span id="lovable-badge-text">Edit with</span>
+		<span id="lovable-badge-logo"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="16" fill="none" viewBox="0 0 52 16">
+  <path fill="#FCFBF8" fill-rule="evenodd" d="M20.318 5.25c.643 0 1.206.14 1.69.418a2.81 2.81 0 0 1 1.118 1.191c.266.513.4 1.115.4 1.807s-.134 1.296-.4 1.812a2.81 2.81 0 0 1-1.118 1.193c-.484.278-1.047.418-1.69.418s-1.208-.14-1.695-.418a2.85 2.85 0 0 1-1.125-1.193c-.262-.516-.393-1.12-.393-1.812s.131-1.294.393-1.807a2.848 2.848 0 0 1 1.125-1.191c.487-.279 1.052-.418 1.695-.418Zm0 1.425c-.27 0-.504.076-.7.228-.193.147-.34.37-.443.67-.102.295-.153.66-.153 1.093 0 .435.05.801.153 1.1.102.3.25.524.443.676.196.147.43.22.7.22.27 0 .502-.073.694-.22.193-.152.341-.375.443-.67.103-.299.153-.667.153-1.106 0-.65-.112-1.145-.337-1.481a1.08 1.08 0 0 0-.953-.51ZM32.7 5.25c.61 0 1.127.1 1.549.3.422.197.74.48.953.849.217.368.325.809.325 1.32v2.704c0 .29.02.562.062.812.044.245.108.4.19.466V12h-1.935a5.895 5.895 0 0 1-.105-.684 7.745 7.745 0 0 1-.02-.228 2.293 2.293 0 0 1-.151.203c-.205.242-.47.437-.793.584-.32.143-.685.215-1.094.215-.406 0-.77-.08-1.094-.24a1.845 1.845 0 0 1-.756-.682 1.984 1.984 0 0 1-.27-1.045c0-.606.178-1.069.535-1.388.356-.324.87-.534 1.542-.633l1.125-.16c.225-.032.403-.074.534-.123a.622.622 0 0 0 .288-.196.549.549 0 0 0 .093-.327.65.65 0 0 0-.11-.367.702.702 0 0 0-.32-.27c-.14-.07-.31-.105-.51-.105-.32 0-.576.083-.768.251-.193.164-.298.39-.314.676h-1.923c.016-.434.147-.82.393-1.155.25-.34.596-.604 1.039-.792.442-.189.954-.283 1.535-.283Zm.99 3.498a.98.98 0 0 1-.215.14 2.49 2.49 0 0 1-.584.178l-.473.092c-.315.061-.553.156-.713.283-.155.127-.233.305-.233.534 0 .23.084.412.252.547.168.135.383.203.645.203s.494-.058.694-.173c.201-.118.355-.282.461-.49.11-.21.166-.448.166-.714v-.6Zm4.526-2.375c.065-.125.138-.243.221-.349.197-.25.437-.44.719-.571.282-.135.6-.203.952-.203.528 0 .988.138 1.377.412.389.275.688.67.896 1.186.21.512.314 1.12.314 1.824 0 .7-.107 1.309-.32 1.825-.213.512-.518.906-.915 1.18-.393.275-.854.412-1.383.412-.352 0-.667-.062-.946-.184a1.832 1.832 0 0 1-.7-.554 2.2 2.2 0 0 1-.234-.383V12h-1.843V3h1.862v3.373Zm1.284.296c-.274 0-.51.085-.707.253-.192.163-.338.397-.436.7a3.376 3.376 0 0 0-.148 1.05c0 .406.05.759.148 1.058.098.299.243.53.436.694.197.164.433.246.707.246.279 0 .512-.082.7-.246.193-.164.336-.395.43-.694.099-.3.148-.652.148-1.058 0-.405-.05-.757-.147-1.056-.095-.299-.238-.53-.43-.694a1.015 1.015 0 0 0-.7-.253Zm9.416-1.419c.602 0 1.136.131 1.604.393.466.262.829.643 1.086 1.143.263.5.394 1.097.394 1.794 0 .25-.002.449-.006.596H47.51c.018.288.071.538.164.75a1.3 1.3 0 0 0 .491.596c.214.13.465.196.757.196.319 0 .583-.082.792-.246.209-.167.34-.403.393-.706h1.862a2.48 2.48 0 0 1-.485 1.235 2.54 2.54 0 0 1-1.051.805c-.439.188-.949.283-1.53.283-.655 0-1.225-.125-1.708-.375a2.672 2.672 0 0 1-1.13-1.143c-.267-.508-.4-1.137-.4-1.887 0-.712.14-1.327.418-1.843a2.86 2.86 0 0 1 1.155-1.186c.491-.27 1.051-.405 1.678-.405Zm-.044 1.345c-.274 0-.516.068-.725.203a1.29 1.29 0 0 0-.479.59 2.045 2.045 0 0 0-.132.498h2.562a1.873 1.873 0 0 0-.138-.602 1.061 1.061 0 0 0-.418-.516 1.243 1.243 0 0 0-.67-.173Z" clip-rule="evenodd"></path>
+  <path fill="#FCFBF8" d="m26.605 9.995 1.342-4.566h1.924L27.628 12h-2.07l-2.33-6.57h1.98l1.397 4.565Zm-13.013.143h2.256c1.632 0 1.421 1.837 1.418 1.861h-5.603V3h1.93v7.138Zm31.516 1.861h-1.862V3h1.862v8.999Z"></path>
+  <path fill="url(#a)" fill-rule="evenodd" d="M2.7 3c1.492 0 2.7 1.192 2.7 2.663v1.012h.9c1.49 0 2.7 1.192 2.7 2.662S7.791 12 6.3 12H0V5.663C0 4.193 1.209 3 2.7 3Z" clip-rule="evenodd"></path>
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(-1.54236 7.07838 -10.231 -2.15602 4.627 5.022)" gradientUnits="userSpaceOnUse">
+      <stop offset=".106" stop-color="#FE7B02"></stop>
+      <stop offset=".394" stop-color="#FE3F21"></stop>
+      <stop offset=".608" stop-color="#F858BC"></stop>
+      <stop offset=".929" stop-color="#575ECF"></stop>
+    </radialGradient>
+  </defs>
+</svg>
+
+</span>
+	</a>
+	
+	<span id="lovable-badge-divider" aria-hidden="true"></span>
+	
+	<button id="lovable-badge-close" aria-label="Dismiss" title="Dismiss" type="button">
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true">
+			<path d="M10.646 4.646a.5.5 0 1 1 .707.708L8.707 8l2.646 2.646a.5.5 0 1 1-.707.707L8 8.707l-2.646 2.646a.5.5 0 1 1-.708-.707L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708L8 7.293l2.646-2.647Z"></path>
+		</svg>
+	</button>
+</aside>
+<script>
+	(() => {
+		if (window.self !== window.top || navigator.userAgent.includes('puppeteer')) {
+			const badge = document.querySelector('#lovable-badge');
+			if (badge) {
+				badge.style.display = 'none';
+			}
+			return;
+		}
+
+		const closeButton = document.querySelector('#lovable-badge-close');
+		if (closeButton) {
+			closeButton.addEventListener('click', function(event) {
+				event.preventDefault();
+				event.stopPropagation();
+				const badge = document.querySelector('#lovable-badge');
+				if (badge) {
+					badge.classList.add('closing');
+					setTimeout(function() {
+						if (badge) {
+							badge.style.display = 'none';
+						}
+					}, 240);
+				}
+			});
+		}
+	})();
+</script>
+</body></html>
