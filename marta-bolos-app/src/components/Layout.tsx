@@ -99,6 +99,16 @@ export const Layout: React.FC<LayoutProps> = ({
           {settings.phone || '+258 84 000 0000'} · {settings.store_location || 'Matola, Tsalala'}
         </p>
         <p>© {new Date().getFullYear()} {settings.business_name || 'Marta Bolos'}. Todos os direitos reservados.</p>
+        <p className="pt-1">
+          <a
+            href="https://menova.mz"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold tracking-wider text-muted-foreground hover:text-foreground transition-colors"
+          >
+            CRIADO POR MENOVA.MZ
+          </a>
+        </p>
       </footer>
 
       <nav
