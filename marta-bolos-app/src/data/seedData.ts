@@ -189,7 +189,7 @@ export const SEED_SETTINGS: StoreSettings = {
   collection_enabled: true,
   delivery_fee_mt: 150,
   delivery_instructions: 'Entregas em Maputo e Matola das 09h00 às 18h00.',
-  collection_instructions: 'Levantamento na nossa loja na Av. Julius Nyerere, Maputo, após confirmação no WhatsApp.',
+  collection_instructions: '',
   opening_hours: 'Segunda a Sábado: 08h00 – 19h00',
   store_location: 'Matola, Tsalala',
   instagram_url: '',
