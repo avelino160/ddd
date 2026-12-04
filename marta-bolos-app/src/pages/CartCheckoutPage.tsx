@@ -313,11 +313,11 @@ export const CartCheckoutPage: React.FC = () => {
                       className="w-full rounded-2xl border border-border bg-background px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-primary"
                     />
                   </>
-                ) : (
+                ) : settings.collection_instructions ? (
                   <div className="rounded-2xl bg-accent/50 p-3 text-xs text-foreground">
                     {settings.collection_instructions}
                   </div>
-                )}
+                ) : null}
 
                 <textarea
                   rows={2}
