@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #542B13;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #75421F;
+  --color-secondary-foreground: #FFFFFF;
+  --color-background: #F8F3EC;
+  --color-foreground: #302016;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #302016;
+  --color-accent: #E8D9C8;
+  --color-accent-foreground: #302016;
+  --color-muted: #EFE7DC;
+  --color-muted-foreground: #887D73;
+  --color-border: #E5D6C5;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
+
+/* Hide any external Lovable badge if injected */
+a[href*="lovable.dev"],
+iframe[src*="lovable.dev"],
+div[style*="Edit with Lovable"],
+.lovable-badge,
+#lovable-badge {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  z-index: -9999 !important;
+}
