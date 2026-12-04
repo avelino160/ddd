@@ -1,4 +1,7 @@
 {
-  "buildCommand": "",
-  "outputDirectory": "."
+  "buildCommand": "cd marta-bolos-app && npm install && npm run build",
+  "outputDirectory": "marta-bolos-app/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }
